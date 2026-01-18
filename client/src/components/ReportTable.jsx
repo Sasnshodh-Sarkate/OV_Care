@@ -81,7 +81,7 @@ const ReportTable = ({ reports, onAddClick, onEditClick, searchTerm, setSearchTe
                     </thead>
                     <tbody>
                         {filteredReports.map((report, idx) => (
-                            <tr key={idx} className="border-b border-slate-50 hover:bg-slate-50 transition-colors">
+                              <tr key={idx} className="border-b border-slate-50 hover:bg-slate-50 transition-colors">
                                 <td className="px-4 py-4 text-center">
                                     <button
                                         onClick={() => onEditClick(report)}

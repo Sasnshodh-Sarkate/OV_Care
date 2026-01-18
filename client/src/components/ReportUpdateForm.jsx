@@ -244,7 +244,7 @@ const ReportUpdateForm = ({ initialData, handleInputChange, handleSubmit, onBack
                                             />
                                         </div>
                                         <div className="flex flex-col gap-1">
-                                            <label className="text-[13px] font-bold text-slate-500">Last Review Date</label>
+                                            <label className="text-[13px] font-bold text-slate-500">Last Review Date *</label>
                                             <input
                                                 type="date"
                                                 name="Last_ReviewDate"
